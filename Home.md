@@ -13,7 +13,6 @@
         <li><a href="#eight">Grade 11 - String Manipulation</a></li>
         <li> <a href="#nine">Grade 11 - Summative</a></li>
         <li><a href="#ten">Coding Challenge - Fire</a></li>
-
         <h2 id="one">Fish Tank</h2>
         <h6>Made in Khan Academy within the guidance of their modules</h6>  
 ``` 
@@ -46,11 +45,12 @@ drawFish (316,298,84,156);
 drawFish (209,186,15,200);
 drawFish (133,85,126,99);
 ```
-   
-        <h2 id="two">Second Post</h2>
-        <h6>September 12th, 2011</h6>
-        
- 
+     
+</html>
 
+<html>
+
+  <h2 id="two">Second Post</h2>
+        <h6>September 12th, 2011</h6>
         
 </html>
